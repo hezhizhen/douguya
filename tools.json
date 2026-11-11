@@ -396,5 +396,17 @@
       "人机对弈",
       "棋类游戏"
     ]
+  },
+  {
+    "id": "wukong-tiger-engine",
+    "name": "黑神话：悟空 · 虎先锋",
+    "url": "https://www.anxiangsir.com/wukong-tiger-engine/",
+    "category": "趣味体验",
+    "description": "在复刻的卧虎寺场景中挑战虎先锋，体验棍法、闪避和法术等战斗操作。",
+    "tags": [
+      "黑神话：悟空",
+      "动作游戏",
+      "Boss 战"
+    ]
   }
 ]
