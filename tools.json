@@ -408,5 +408,18 @@
       "动作游戏",
       "Boss 战"
     ]
+  },
+  {
+    "id": "organic-city",
+    "name": "Organic City",
+    "url": "https://organiccity.org/",
+    "icon": "https://organiccity.org/img/fav.png",
+    "category": "趣味体验",
+    "description": "观看无限缩放的超现实城市画作，在层层相连的建筑场景中漫游。",
+    "tags": [
+      "Zoomquilt",
+      "数字艺术",
+      "城市景观"
+    ]
   }
 ]
