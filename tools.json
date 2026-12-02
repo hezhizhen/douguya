@@ -433,5 +433,18 @@
       "卡牌收集",
       "1000亿分之一"
     ]
+  },
+  {
+    "id": "bc-podcast-rich",
+    "name": "BC 播客大卷王",
+    "url": "https://rich.beyondcodefm.com/",
+    "icon": "https://rich.beyondcodefm.com/favicon-32x32.png",
+    "category": "趣味体验",
+    "description": "在 Beyond Code 播客主题的大富翁游戏里实时掷骰、买节目和收租，可与好友组局或和 AI 练习。",
+    "tags": [
+      "Beyond Code",
+      "大富翁",
+      "多人游戏"
+    ]
   }
 ]
